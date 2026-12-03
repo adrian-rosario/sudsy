@@ -1,0 +1,16 @@
+# compiled binary
+/sudsy
+sudsy
+
+# scan outputs — contain account IDs, ARNs, EIPs, resource IDs. Never commit.
+report*.md
+*.md.report
+
+# operational doc with LIVE account numbers, resource IDs, and access-key IDs.
+# Keep local / private — do not push (especially if this repo goes public).
+REMEDIATION.md
+
+# os / editor noise
+.DS_Store
+.idea/
+.vscode/
